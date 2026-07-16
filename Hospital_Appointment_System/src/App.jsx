@@ -42,7 +42,7 @@ function App() {
       <h1>Hospital System</h1>
 
       <div className="card">
-        <h2>Book an Appointment</h2>
+        <h2>Book Appointment</h2>
         <form onSubmit={handleSubmit}>
           <label>Patient Name</label>
           <input
