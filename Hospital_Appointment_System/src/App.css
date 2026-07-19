@@ -6,104 +6,242 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #f0f4f8;
+  background-color: #f0f2f5;
   color: #333;
 }
 
 .container {
-  max-width: 700px;
-  margin: 40px auto;
-  padding: 20px;
+  max-width: 960px;
+  margin: 30px auto;
+  padding: 0 16px;
 }
 
-h1 {
-  text-align: center;
-  margin-bottom: 30px;
-  color: #2c5282;
-}
-
-h2 {
+/* Top bar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   margin-bottom: 16px;
-  color: #2c5282;
 }
 
-.card {
-  background: #fff;
-  border-radius: 8px;
-  padding: 24px;
-  margin-bottom: 24px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+.topbar h1 {
+  font-size: 22px;
+  color: #1a73e8;
 }
 
-form label {
-  display: block;
-  margin-bottom: 4px;
-  font-weight: bold;
+.logout-btn {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
   font-size: 14px;
 }
 
-form input,
-form select {
-  width: 100%;
-  padding: 10px;
+.logout-btn:hover {
+  background: #b71c1c;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #1a73e8;
+  padding-bottom: 8px;
+}
+
+.nav button {
+  background: none;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+}
+
+.nav button:hover {
+  background: #e8f0fe;
+  color: #1a73e8;
+}
+
+.nav button.active {
+  background: #1a73e8;
+  color: white;
+  border-color: #1a73e8;
+}
+
+/* Card */
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
   margin-bottom: 16px;
+  font-size: 18px;
+  color: #222;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+/* Login page */
+.container > h1 {
+  text-align: center;
+  color: #1a73e8;
+  font-size: 26px;
+  margin-bottom: 24px;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #444;
+}
+
+input, select {
+  padding: 10px;
   border: 1px solid #ccc;
   border-radius: 4px;
   font-size: 14px;
+  width: 100%;
 }
 
-form button {
-  width: 100%;
-  padding: 12px;
-  background-color: #2c5282;
+input:focus, select:focus {
+  outline: none;
+  border-color: #1a73e8;
+}
+
+button[type="submit"] {
+  background: #1a73e8;
   color: white;
   border: none;
+  padding: 10px;
   border-radius: 4px;
-  font-size: 16px;
+  font-size: 15px;
   cursor: pointer;
+  margin-top: 6px;
 }
 
-form button:hover {
-  background-color: #1a365d;
+button[type="submit"]:hover {
+  background: #1558b0;
 }
 
-.message {
+.error {
+  color: #e53935;
+  font-size: 13px;
+}
+
+.success {
+  color: #2e7d32;
+  font-size: 13px;
+}
+
+.hint {
   margin-top: 12px;
-  color: green;
-  font-weight: bold;
+  font-size: 13px;
+  color: #777;
+  text-align: center;
 }
 
+/* Stats grid */
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.stat-num {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1a73e8;
+}
+
+/* Table */
 table {
   width: 100%;
   border-collapse: collapse;
   font-size: 14px;
 }
 
-th,
-td {
-  border: 1px solid #ddd;
-  padding: 10px;
-  text-align: left;
-}
-
 th {
-  background-color: #2c5282;
-  color: white;
+  background: #f5f5f5;
+  text-align: left;
+  padding: 10px;
+  border-bottom: 2px solid #ddd;
+  color: #444;
 }
 
-tr:nth-child(even) {
-  background-color: #f7fafc;
+td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
 }
 
-.delete-btn {
-  background-color: #e53e3e;
-  color: white;
-  border: none;
-  padding: 6px 12px;
+tr:hover {
+  background: #f9f9f9;
+}
+
+/* Status badges */
+.badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.badge.confirmed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.badge.pending {
+  background: #fff8e1;
+  color: #f57f17;
+}
+
+.badge.cancelled {
+  background: #ffebee;
+  color: #c62828;
+}
+
+/* Cancel button in table */
+.cancel-btn {
+  background: #fff;
+  color: #e53935;
+  border: 1px solid #e53935;
+  padding: 4px 10px;
   border-radius: 4px;
   cursor: pointer;
+  font-size: 13px;
 }
 
-.delete-btn:hover {
-  background-color: #c53030;
+.cancel-btn:hover {
+  background: #ffebee;
 }
