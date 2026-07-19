@@ -4,7 +4,7 @@ import "./App.css";
 const doctors = [
   { id: 1, name: "Dr. Sarah Johnson", specialty: "General Physician" },
   { id: 2, name: "Dr. Mark Williams", specialty: "Cardiologist" },
-  { id: 3, name: "Dr. Emily Davis", specialty: "Dermatologist" },
+  { id: 3, name: "Dr. Emily Brown", specialty: "Dermatologist" },
 ];
 
 function App() {
