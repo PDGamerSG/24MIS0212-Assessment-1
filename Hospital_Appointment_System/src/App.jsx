@@ -4,7 +4,11 @@ import "./App.css";
 const doctors = [
   { id: 1, name: "Dr. Sarah Johnson", specialty: "General Physician" },
   { id: 2, name: "Dr. Mark Williams", specialty: "Cardiologist" },
+<<<<<<< HEAD
   { id: 3, name: "Dr. Emily Brown", specialty: "Dermatologist" },
+=======
+  { id: 3, name: "Dr. Emily Clark", specialty: "Dermatologist" },
+>>>>>>> conflict-branch
 ];
 
 function App() {
